@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Birthday Card</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    
+body {
+  font-family: 'Arial', sans-serif;
+  text-align: center;
+  background-color: #ffefd5;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  width: 350px;
+  padding: 20px;
+  transition: transform 0.3s ease-in-out;
+  overflow: hidden;
+}
+
+.card-image {
+  width: 80%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.card .front, .card .inside {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.hidden {
+  display: none;
+}
+
+h1, h2 {
+  color: #444;
+}
+
+p {
+  color: #666;
+  font-size: 16px;
+  margin: 10px 0;
+}
+
+button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  background-color: #ff7f50;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+button:hover {
+  background-color: #ff6347;
+}
+
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="front">
+      <img src="Snapchat-1508324461.jpg" alt="Happy Birthday" class="card-image">
+      <h1>🎉 Happy Birthday! 🎉</h1>
+      <button id="open-card">Open Card</button>
+    </div>
+    <div class="inside hidden">
+      <img src="birthday_inside.jpg" alt="Birthday Celebration" class="card-image">
+      <h2>Happy Birthday to You! 🎂</h2>
+      <p>Wishing you a day filled with love, laughter, and unforgettable moments. 💖</p>
+      <button id="close-card">Close Card</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
+
+ 
+
